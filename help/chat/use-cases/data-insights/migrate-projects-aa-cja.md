@@ -48,7 +48,7 @@ El compañero comprueba que las dimensiones y métricas del proyecto están asig
 
 ## Comience con un plan paso a paso de AA a CJA
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508680/?captions=spa&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >

@@ -45,7 +45,7 @@ Descubra cómo la Guía de implementación de ACA en CX Enterprise Coworker crea
 - Cómo difieren los planes entre una implementación de CJA existente y una implementación de Content Analytics independiente.
 - Realizar un seguimiento del progreso, revisar las suposiciones y exportar tareas de implementación a CSV y Jira.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508671/?captions=spa&learn=on&enablevpops)
 
 ## Añadir Content Analytics a una implementación de CJA existente
 
