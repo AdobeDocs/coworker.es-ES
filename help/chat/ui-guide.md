@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 3%
 ---
 # Introducción al chat con compañeros {#ui-guide}
@@ -25,6 +25,7 @@ La siguiente tabla muestra dónde está disponible cada experiencia.
 | Real-Time CDP | Disponible ahora | Próximamente |
 | Adobe Journey Optimizer | Disponible ahora | Próximamente |
 | Adobe Journey Optimizer B2B Edition | Disponible ahora | Próximamente |
+| Adobe Campaign v8 | Disponible ahora | Disponible ahora |
 | Customer Journey Analytics | Disponible ahora | Disponible ahora |
 | Customer Journey Analytics B2B edition | Disponible ahora | Disponible ahora |
 | Content Analytics | Disponible ahora | Disponible ahora |
@@ -40,7 +41,7 @@ La siguiente tabla muestra dónde está disponible cada experiencia.
 
 Inicie sesión en [!DNL Coworker] con sus credenciales de Adobe.
 
-1. [Inicia sesión](https://experienceleague.adobe.com/es/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) en CX Enterprise con tu Adobe ID.
+1. [Inicia sesión](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) en CX Enterprise con tu Adobe ID.
 
    Después de iniciar sesión, puede abrir [!DNL Coworker] desde el menú de la aplicación [!DNL CX Enterprise] o mediante un vínculo directo:
 
@@ -52,7 +53,7 @@ Inicie sesión en [!DNL Coworker] con sus credenciales de Adobe.
 
 ## Conozca los conceptos básicos de Coworker Chat
 
->[!VIDEO](https://video.tv.adobe.com/v/3498570?captions=spa&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## Especifique las preferencias de Compañero {#preferences}
 
@@ -63,7 +64,7 @@ En la parte inferior izquierda de la interfaz, puede especificar las opciones y 
 | Configuración/opción | Úselo para lo siguiente |
 | --- | --- |
 | Nombre de cuenta y correo electrónico | Confirme la cuenta de Adobe con la que ha iniciado sesión. |
-| **[!UICONTROL Notificaciones]** (icono de campana) | Ver tus [notificaciones](https://experienceleague.adobe.com/es/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
+| **[!UICONTROL Notificaciones]** (icono de campana) | Ver tus [notificaciones](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
 | **[!UICONTROL Tema]** | Cambiar entre los temas Claro y Oscuro. |
 | **[!UICONTROL Configuración de la aplicación]** | Ver los detalles de la cuenta y la configuración de Workspace. |
 | **[!UICONTROL Preferencias]** | Abra su cuenta [preferencias](https://experienceleague.adobe.com/es/docs/core-services/interface/features/account-preferences). La flecha indica que la página se abre fuera de Compañero de trabajo. |
@@ -226,7 +227,7 @@ Utilice el conmutador de vista para cambiar entre los diseños de cuadrícula y 
 
 ### Conectar un servidor {#server}
 
-Servidor: una integración conecta Coworker Chat con herramientas y servicios externos, como Adobe Journey Optimizer, Real-Time CDP, Target y Workfront.
+Servidor: una integración conecta Coworker Chat con herramientas y servicios externos, como Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target y Workfront.
 
 1. Vaya a **[!UICONTROL Personalizaciones]** > **[!UICONTROL Usuario]** > **[!UICONTROL Integraciones]**
 
