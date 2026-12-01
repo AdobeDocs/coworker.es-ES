@@ -4,9 +4,9 @@ title: Flujos de trabajo de chat
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
+source-wordcount: '9536'
 ht-degree: 6%
 ---
 # Flujos de trabajo de Coworker Chat {#use-cases}
@@ -176,7 +176,7 @@ El chat de compañeros de trabajo le permite consultar, analizar y actuar en los
 | [Crear un informe de contenido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Convierta una dirección de campaña aprobada en requisitos para la oferta, el tono, los mensajes clave, el canal, la configuración regional, las variantes y el contenido requerido. | `content-brief` | Adobe Journey Optimizer (AJO) | &quot;Convierta este informe en requisitos de escritura para un correo electrónico de devolución de saldo a los suscriptores de EE. UU. que hayan caducado: 20 % de descuento hasta el domingo, con CTR como KPI&quot;. |
 | [Generar imágenes](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Cree o transforme elementos visuales de campaña para ubicaciones aprobadas, incluidas imágenes a pantalla completa, recortes, superposiciones, variantes y recursos firmados. | `generate-image` | Adobe Journey Optimizer (AJO) | &quot;Genere una imagen principal para este correo electrónico de venta de primavera utilizando la dirección de marca aprobada&quot;. |
 | [Guardar contenido del canal](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Guarde el contenido de la campaña aprobada como recurso de borrador o rellénelo en una plantilla de origen en AJO u otra solución de acción admitida. | `save-channel-content` | Adobe Journey Optimizer (AJO) | &quot;Rellene el contenido aprobado en la plantilla de origen y prepárelo para su revisión&quot;. |
-| [Revisar y regenerar contenido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Aplique cambios confirmados al contenido de la campaña existente, incluidos términos, tonos, traducciones, líneas de asunto, llamadas a la acción y resultados de la revisión. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;Aumente el tono preservando al mismo tiempo la oferta aprobada y el CTA&quot;. |
+| [Revisar y regenerar contenido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Aplique los cambios confirmados al contenido de la campaña existente, incluidos términos, tonos, traducciones, líneas de asunto, CTA y resultados de revisión. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;Aumente el tono preservando al mismo tiempo la oferta aprobada y el CTA&quot;. |
 
 **Información relacionada**
 
@@ -308,6 +308,8 @@ Utilice el chat de Coworker para buscar y actualizar entregas, administrar recur
 **Información relacionada**
 
 * [Introducción a Adobe Campaign](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/get-started){target="_blank"} proporciona información general sobre Adobe Campaign v8.
+* [Trabajar con IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} proporciona información general sobre el compañero de trabajo y las habilidades disponibles en Adobe Campaign v8.
+* [Trabajar con IA en la web de Campaign](https://experienceleague.adobe.com/es/docs/campaign-web/v8/start/ai-features){target="_blank"} explica cómo abrir Colaborador desde la web de Campaign y enumera las preguntas sugeridas.
 
 ## Optimización
 
