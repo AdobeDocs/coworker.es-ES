@@ -6,9 +6,9 @@ description: Obtenga información sobre las herramientas de IA en CX Enterprise.
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 4c82db341547bf3009009a3fea4a88e294ce6c24
+source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
 workflow-type: tm+mt
-source-wordcount: '408'
+source-wordcount: '411'
 ht-degree: 20%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 20%
 - Administración {#administration}
   - [Control de acceso para el compañero](./administration/access-control.md)
   - [Auditar eventos de compañeros](./administration/audit.md)
+  - {hide-from-toc}[Administrar créditos de Compañero](./administration/manage-credits.md)
 - Chat de compañeros {#chat}
   - [Acerca de Coworker Chat](./chat/overview.md)
   - [Introducción al chat con compañeros](./chat/ui-guide.md)
