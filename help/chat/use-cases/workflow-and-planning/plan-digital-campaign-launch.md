@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 # Planificar un lanzamiento de campaña digital con [!DNL Coworker]
 
-Planificar un lanzamiento digital de una nueva propiedad suele significar incorporar equipos de análisis, audiencia, creativos y web que pueden tardar semanas. En este vídeo, aprenderá cómo Adobe Enterprise Coworker planea el lanzamiento digital de una nueva propiedad en Miami desde una sola conversación. El compañero entiende el objetivo y el historial del primer mensaje, combina datos de Experience Platform de origen con datos de Market Intelligence de Semrush en directo y, a continuación, crea la audiencia, el recorrido del cliente, el experimento de contenido y la página de aterrizaje, mientras que la gobernanza, el consentimiento y las reglas empresariales permanecen en vigor con la revisión humana donde es necesario.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503876?captions=spa&learn=on)
+La planificación de un lanzamiento digital para una nueva propiedad suele implicar la coordinación de equipos de análisis, audiencia, creativos y web. Conozca cómo Adobe CX Enterprise Coworker planea un lanzamiento digital para una nueva propiedad en Miami desde una conversación. Combine datos de Experience Platform con inteligencia de mercado de [!DNL SEMrush] para generar audiencias, recorridos, experimentos de contenido y páginas de aterrizaje. Mantenga la gobernanza, el consentimiento, las reglas empresariales y la revisión humana en su lugar durante todo el lanzamiento.
 
 ## Priorizar el día y articular un objetivo
 
@@ -72,13 +69,13 @@ Antes de crear el correo electrónico, el colaborador revisa el análisis de con
 * Genera recomendaciones y configura un experimento con dos variantes: la A (racional) y la B (emocional).
 * Configura todo en Journey Optimizer y, a continuación, crea la página de aterrizaje de ofertas en Adobe Experience Manager.
 
-## Medir los resultados con memoria a largo plazo
+## Medir resultados de campañas {#measure-results-with-long-term-memory}
 
-Unas semanas después del lanzamiento, Coworker utiliza memoria a largo plazo para comprobar cómo se ejecuta la campaña:
+Unas semanas después del lanzamiento, vuelva a la conversación de la campaña para revisar el rendimiento de la campaña.
 
-* Mide los resultados con las mismas campañas de puntos de referencia de anteriormente en la conversación: nunca perdió el hilo.
-* Le permite ejecutar un lanzamiento complejo de varios sistemas mientras las reglas empresariales y de gobernanza permanecen en vigor.
-* Mantiene la revisión humana disponible donde sea necesario y marca la tarea como completada en Adobe Workfront.
+Proporcione la campaña y los detalles de referencia necesarios para el análisis. Las preferencias de Memoria guardada no conservan un flujo de trabajo de campaña completo ni monitorizan automáticamente su rendimiento.
+
+Para ver la distinción entre las preferencias guardadas y el historial de conversaciones, consulte [Memoria en el compañero](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
 
 ## Por qué el Coworker es importante para el marketing B2C
 

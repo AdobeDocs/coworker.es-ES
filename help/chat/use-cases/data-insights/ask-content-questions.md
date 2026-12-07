@@ -4,9 +4,9 @@ description: Pregunte en Coworker Chat sobre su contenido en un lenguaje sencill
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -30,13 +30,13 @@ Para hacer preguntas sobre su contenido, necesita:
 
 * Chat de compañeros conectado a las vistas de datos de Customer Journey Analytics. Ver [Introducción al análisis de datos con Coworker Chat](/help/chat/use-cases/data-insights/analytics-chat.md).
 * Ver el acceso a las vistas de datos que desea analizar. El chat de compañeros hereda sus permisos de Customer Journey Analytics.
-* Vista de datos configurada para Content Analytics. Consulte [Configuración de Content Analytics](https://experienceleague.adobe.com/es/docs/analytics-platform/using/content-analytics/configuration/configuration) en la guía de Customer Journey Analytics.
+* Vista de datos configurada para Content Analytics. Consulte [Configuración de Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/configuration) en la guía de Customer Journey Analytics.
 
 ## Formular una pregunta de contenido
 
 1. Inicie sesión en Coworker.
 
-1. Seleccione **[!UICONTROL Nuevo chat]**.
+1. Select **[!UICONTROL Nuevo chat]**.
 
 1. En el campo de texto, haga una pregunta sobre el contenido. Por ejemplo:
 
@@ -93,11 +93,11 @@ La aptitud comprende cómo se estructuran los datos de Content Analytics. Por ej
 * **ID de experiencia:** Cuando pregunta por una página específica, la aptitud filtra por el ID de experiencia de contenido que identifica esa página.
 * **Atributos generados por IA:** Cada recurso y experiencia se describe mediante atributos como estilo fotográfico, colores, tono y estrategia de persuasión. La aptitud utiliza estos atributos para explicar por qué el contenido tiene un buen rendimiento, no solo qué contenido lo tiene bien.
 
-Para obtener la lista completa de componentes, consulte [Componentes de Content Analytics](https://experienceleague.adobe.com/es/docs/analytics-platform/using/content-analytics/report/components) en la guía de Customer Journey Analytics.
+Para obtener la lista completa de componentes, consulte [Componentes de Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/components) en la guía de Customer Journey Analytics.
 
 ### Atribución
 
-La aptitud elige el modelo de atribución que mejor se adapte a su pregunta. Por ejemplo, una pregunta sobre los clics en una imagen se responde de forma diferente a una pregunta sobre la cantidad de ingresos que contribuyó esa imagen. Para obtener más información, consulte [Modelos de atribución](https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) en la guía de Customer Journey Analytics.
+La aptitud elige el modelo de atribución que mejor se adapte a su pregunta. Por ejemplo, una pregunta sobre los clics en una imagen se responde de forma diferente a una pregunta sobre la cantidad de ingresos que contribuyó esa imagen. Para obtener más información, consulte [Modelos de atribución](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) en la guía de Customer Journey Analytics.
 
 ### Análisis y flujos de trabajo comunes
 
@@ -121,7 +121,7 @@ La aptitud selecciona visualizaciones que se ajustan a la pregunta y a los datos
 * Asigne un nombre a la métrica y el intervalo de fechas que desea analizar, como los ingresos del último trimestre.
 * Especifique los segmentos, audiencias o canales que desea comparar.
 * Pregunte por los atributos de contenido, como imágenes, temas o mensajes, en lugar de por archivos individuales cuando desee saber por qué el contenido tiene un buen rendimiento.
-* Agregue su vista de datos preferida a la memoria de Chat de Coworker si siempre analiza la misma. Ver [Agregar una vista de datos o una preferencia de grupo de informes en la memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Pida explícitamente a Coworker Chat que recuerde su vista de datos predeterminada. Ver [Guardar valores predeterminados de informes](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximos pasos
 

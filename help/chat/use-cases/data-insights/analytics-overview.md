@@ -4,9 +4,9 @@ description: Utilice el chat de Adobe CX Enterprise Coworker para analizar los d
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -24,7 +24,7 @@ El chat de compañeros hereda los permisos de Customer Journey Analytics o Adobe
 
 Cuando crea una visualización en el chat de Coworker, puede abrirla en Analysis Workspace en cualquier momento para tener un mayor control manual. Consulte [Abrir una visualización en Analysis Workspace](/help/chat/use-cases/data-insights/analytics-chat.md#open-a-visualization-in-analysis-workspace).
 
-En Customer Journey Analytics, también puede utilizar Colaborador en un panel de chat en Analysis Workspace. En este caso, el colaborador utiliza el proyecto abierto como contexto y puede añadir paneles, tablas y componentes directamente al proyecto. Para decidir cuál usar, consulte [Elegir entre Coworker en Workspace y la aplicación Coworker](https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application) en la guía de Customer Journey Analytics.
+En Customer Journey Analytics, también puede utilizar Colaborador en un panel de chat en Analysis Workspace. En este caso, el colaborador utiliza el proyecto abierto como contexto y puede añadir paneles, tablas y componentes directamente al proyecto. Para decidir cuál usar, consulte [Elegir entre Coworker en Workspace y la aplicación Coworker](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application) en la guía de Customer Journey Analytics.
 
 ## Respuestas rápidas y trabajo profundo
 
@@ -93,7 +93,7 @@ Las siguientes habilidades están disponibles para analizar datos de Customer Jo
   * Asigne un nombre al grupo de informes y a la vista de datos específicos que desea comparar al validar los datos.
   * Complete primero un análisis y, a continuación, pida a Chat del compañero que lo guarde como una habilidad, poniéndole un nombre claro y descriptivo y anotando la frecuencia con la que planea reutilizarlo.
 
-* Añade direcciones estándar a la memoria de Coworker Chat. Por ejemplo, si siempre utiliza datos de las mismas vistas de datos o grupos de informes, agréguelos a la memoria. Para obtener más información, consulte [Agregar una vista de datos o una preferencia de grupo de informes en Memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory) en Introducción al análisis de datos con Chat del compañero.
+* Pida explícitamente a Chat del compañero que recuerde su vista de datos predeterminada o grupo de informes para futuras conversaciones relevantes. Ver [Guardar valores predeterminados de informes](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximos pasos
 
