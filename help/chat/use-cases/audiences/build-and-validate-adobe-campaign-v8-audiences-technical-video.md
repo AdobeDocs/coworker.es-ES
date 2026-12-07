@@ -23,4 +23,4 @@ ht-degree: 0%
 
 Aprenda a utilizar CX Enterprise Coworker para convertir un informe de campaña en una audiencia de carro de compras abandonado en Adobe Campaign v8 a través de una conversación natural. En este vídeo, refina las reglas de segmentación, valida los resultados con ejemplos de perfil y desgloses de condiciones, aprueba la creación de audiencias y revisa el flujo de trabajo generado en Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509277/?captions=spa&learn=on)
