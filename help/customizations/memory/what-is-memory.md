@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Indique la preferencia que desea que el Compañero de trabajo conserve, en lugar
 1. Revisa la tarjeta de confirmación o la notificación en el chat cuando Coworker guarde, actualice o elimine una memoria.
 
 El compañero evalúa si una preferencia solicitada es válida antes de guardarla.
-
-## Contenido de memoria no compatible {#unsupported-memory-content}
-
-Una solicitud explícita no expande lo que admite Memory. El siguiente contenido queda fuera del ámbito de memoria de esta versión:
-
-| Contenido | Ejemplo |
-| --- | --- |
-| Lógica o reglas empresariales | Definición comercial de pérdida como 90 días de inactividad. |
-| Asignaciones de glosarios o terminología | Asignación de pedidos en línea a una métrica de análisis concreta. |
-| Flujos de trabajo o procedimientos reutilizables | Un procedimiento permanente para preparar y publicar un informe de campaña. |
-
-Mantenga los valores predeterminados de trabajo separados del significado empresarial. Una vista de datos predeterminada identifica dónde suele trabajar. No define una asignación de métrica, cálculo o terminología.
 
 ## Preferencias guardadas en conversaciones {#saved-preferences-in-conversations}
 
