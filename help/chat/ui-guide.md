@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # Introducción al chat con compañeros {#ui-guide}
@@ -107,7 +107,7 @@ Para hacer una pregunta a su compañero:
 1. [Abrir Compañero](#sign-in).
 1. Realice una de las siguientes acciones:
 
-   * Seleccione un mensaje en **[!UICONTROL Sugerido para usted]**. El chat de compañeros lo añade al cuadro de entrada, donde puede editarlo.
+   * Select envió un mensaje en **[!UICONTROL Sugerido para usted]**. El chat de compañeros lo añade al cuadro de entrada, donde puede editarlo.
    * Escriba su propia solicitud en el cuadro **[!UICONTROL Preguntar a su compañero]**.
 
 1. (Opcional) Añada contexto, elija cómo responde Chat del compañero o dicte el mensaje. Ver [Agregar contexto y elegir un estilo de respuesta](#input-options).
@@ -221,7 +221,7 @@ Las habilidades son capacidades especializadas que Coworker Chat utiliza automá
 1. En la ficha **[!UICONTROL Aptitudes]**, haga clic en **[!UICONTROL Agregar aptitudes]** para instalar aptitudes desde una nueva fuente.
 1. Escriba un nombre en **[!UICONTROL Buscar]** para encontrar una aptitud.
 Utilice el conmutador de vista para cambiar entre los diseños de cuadrícula y lista.
-1. Seleccione una aptitud para ver el complemento al que pertenece, cuándo lo utiliza Chat del compañero y los archivos que incluye.
+1. Select permite ver el complemento al que pertenece, cuándo lo utiliza Coworker Chat y los archivos que incluye.
 
 1. (Opcional) Haga clic en **[!UICONTROL Ver aptitud.md]** para leer la definición completa de la aptitud o haga clic en **[!UICONTROL Quitar Source]** para desinstalar la aptitud.
 
@@ -243,9 +243,9 @@ Servidor: una integración conecta Coworker Chat con herramientas y servicios ex
 
    * **[!UICONTROL Nombre del servidor]** (obligatorio): escriba un nombre que identifique el servidor en su lista de integraciones, por ejemplo `github` o `slack`.
    * **[!UICONTROL URL o comando de Source]** (obligatorio): Escriba la dirección a la que se conecta Coworker Chat, por ejemplo `https://mcp.example.com/sse`.
-   * **[!UICONTROL Tipo de conexión]**: seleccione el protocolo que usa el servidor para comunicarse con el chat de Coworker, ya sea **[!UICONTROL SSE]** (eventos enviados por el servidor) o **[!UICONTROL HTTP]**. El valor predeterminado es **[!UICONTROL SSE]**.
+   * **[!UICONTROL Tipo de conexión]**: Select usa el protocolo que usa el servidor para comunicarse con el chat de compañeros, ya sea **[!UICONTROL SSE]** (eventos enviados por el servidor) o **[!UICONTROL HTTP]**. El valor predeterminado es **[!UICONTROL SSE]**.
    * **[!UICONTROL Tiempo de espera de la herramienta (segundos)]**: establezca cuánto tiempo espera Coworker Chat a que una herramienta de este servidor responda antes de detener la solicitud. El valor predeterminado es de 60 segundos.
-   * **[!UICONTROL Autenticación]**: Seleccione cómo Coworker Chat prueba su identidad al servidor. El valor predeterminado es **[!UICONTROL None]**, que no envía credenciales. Seleccione otro método si el servidor requiere credenciales.
+   * **[!UICONTROL Autenticación]**: Select muestra cómo Coworker Chat prueba su identidad al servidor. El valor predeterminado es **[!UICONTROL None]**, que no envía credenciales. Select utiliza otro método si el servidor requiere credenciales.
    * **[!UICONTROL Encabezados]**: Haga clic en **[!UICONTROL Agregar encabezado]** para enviar encabezados HTTP adicionales, como una clave API, con cada solicitud al servidor. Esta opción es opcional.
 
 1. Haga clic en **[!UICONTROL Agregar]**.
@@ -264,10 +264,12 @@ Un complemento agrupa habilidades y servidores para que pueda instalarlos y admi
 
 ### Administrar memoria
 
-La memoria permite que Coworker Chat recuerde sus preferencias en todas las conversaciones, por lo que las respuestas siguen siendo relevantes con el tiempo. Use la ficha **[!UICONTROL Memoria]** para controlar lo que guarda.
+Pida explícitamente a Coworker Chat que recuerde las preferencias profesionales admitidas y los valores predeterminados de trabajo. El compañero aplica automáticamente las preferencias guardadas cuando son relevantes en conversaciones posteriores.
 
-1. Haga clic en **[!UICONTROL Memoria]** en la página Personalizaciones.
-1. Activar **[!UICONTROL Habilitar memoria]**. Desactívela para evitar que el chat de compañeros recuerde entre sesiones.
-1. En **[!UICONTROL Preferencias almacenadas]**, revise lo que el chat de compañeros guardó. Puede editar, eliminar o inspeccionar cada entrada y filtrar las entradas por categoría.
-1. Use **[!UICONTROL Historial de recuerdos guardados]** para ver una cronología de cambios en sus recuerdos.
+Vaya a **[!UICONTROL Personalizaciones]** > **[!UICONTROL Memoria]** para ver las memorias guardadas, eliminarlas o deshabilitar la Memoria en el nivel de usuario.
 
+Para editar una preferencia, pídale a Coworker Chat que la actualice en el chat.
+
+Para ver ejemplos compatibles y límites de ámbito, consulte [Memoria en el compañero](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

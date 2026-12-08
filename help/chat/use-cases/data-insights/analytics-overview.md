@@ -4,9 +4,9 @@ description: Utilice el chat de Adobe CX Enterprise Coworker para analizar los d
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -93,7 +93,7 @@ Las siguientes habilidades están disponibles para analizar datos de Customer Jo
   * Asigne un nombre al grupo de informes y a la vista de datos específicos que desea comparar al validar los datos.
   * Complete primero un análisis y, a continuación, pida a Chat del compañero que lo guarde como una habilidad, poniéndole un nombre claro y descriptivo y anotando la frecuencia con la que planea reutilizarlo.
 
-* Añade direcciones estándar a la memoria de Coworker Chat. Por ejemplo, si siempre utiliza datos de las mismas vistas de datos o grupos de informes, agréguelos a la memoria. Para obtener más información, consulte [Agregar una vista de datos o una preferencia de grupo de informes en Memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory) en Introducción al análisis de datos con Chat del compañero.
+* Pida explícitamente a Chat del compañero que recuerde su vista de datos predeterminada o grupo de informes para futuras conversaciones relevantes. Ver [Guardar valores predeterminados de informes](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximos pasos
 

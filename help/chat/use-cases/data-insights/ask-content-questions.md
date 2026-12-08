@@ -4,9 +4,9 @@ description: Pregunte en Coworker Chat sobre su contenido en un lenguaje sencill
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -36,7 +36,7 @@ Para hacer preguntas sobre su contenido, necesita:
 
 1. Inicie sesión en Coworker.
 
-1. Seleccione **[!UICONTROL Nuevo chat]**.
+1. Select **[!UICONTROL Nuevo chat]**.
 
 1. En el campo de texto, haga una pregunta sobre el contenido. Por ejemplo:
 
@@ -121,7 +121,7 @@ La aptitud selecciona visualizaciones que se ajustan a la pregunta y a los datos
 * Asigne un nombre a la métrica y el intervalo de fechas que desea analizar, como los ingresos del último trimestre.
 * Especifique los segmentos, audiencias o canales que desea comparar.
 * Pregunte por los atributos de contenido, como imágenes, temas o mensajes, en lugar de por archivos individuales cuando desee saber por qué el contenido tiene un buen rendimiento.
-* Agregue su vista de datos preferida a la memoria de Chat de Coworker si siempre analiza la misma. Ver [Agregar una vista de datos o una preferencia de grupo de informes en la memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Pida explícitamente a Coworker Chat que recuerde su vista de datos predeterminada. Ver [Guardar valores predeterminados de informes](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximos pasos
 

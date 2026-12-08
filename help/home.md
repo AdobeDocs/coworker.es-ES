@@ -4,9 +4,9 @@ description: Obtenga información sobre Adobe CX Enterprise Coworker, un compañ
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # Información general de CX Enterprise Coworker {#overview}
@@ -25,7 +25,7 @@ Chat de compañeros y Proyectos de compañeros comparten los siguientes componen
 * **Habilidades:** Use libros de reproducción reutilizables en Markdown sin formato para tareas comunes de experiencia del cliente.
 * Conectores **MCP:** actúan en Adobe y sistemas externos mediante el acceso controlado, usando conectores integrados o los suyos propios.
 * **Gobernanza:** Mantenga el control a través de las puertas de aprobación, los permisos heredados de su organización de Adobe, las comprobaciones antes de ejecutar las acciones y un seguimiento de auditoría.
-* **Memoria:** Aplique preferencias, decisiones y correcciones entre sesiones, desde reglas de organización hasta sus preferencias personales.
+* **Memoria:** Guarde explícitamente las preferencias profesionales admitidas y los valores predeterminados de trabajo y aplíquelos automáticamente cuando sean relevantes en las conversaciones.
 * **Collaboration (solo proyectos de compañeros de trabajo):** Mantenga a todas las partes interesadas en un hilo de proyectos, conectando las revisiones, las aprobaciones y los resultados de los agentes con el trabajo desde el inicio hasta el inicio.
 
 ## Elegir una experiencia
