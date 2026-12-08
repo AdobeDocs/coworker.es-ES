@@ -4,14 +4,20 @@ description: Consulte los artículos y vídeos nuevos y actualizados en la docum
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c29ae8ac2b69dd3d5e52529875a9224cb697ebee
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '579'
 ht-degree: 1%
 ---
 # Actualizaciones de la documentación {#documentation-updates}
 
 Utilice esta página para buscar contenido nuevo y actualizado de forma sustancial en la documentación de CX Enterprise Coworker. Las actualizaciones se enumeran por mes, empezando por el más reciente. Para ver los cambios de producto en Colaborador para equipos, consulte las [Notas de la versión de Colaborador para equipos](../coworker-for-teams/release-notes.md).
+
+## Diciembre de 2026 {#dec-2026}
+
+**8 de diciembre de 2026**
+
+* Actualizado: [Flujos de trabajo de chat de compañeros](../chat/use-cases/workflows.md). La sección Campañas orquestadas, ahora denominada Campañas orquestadas de Journey Optimizer, enumera la aptitud Flujo de trabajo de campaña orquestada, que reemplaza las habilidades Lista de campañas orquestadas, Obtención de campaña orquestada y Procesador de flujo de trabajo de campaña orquestada.
 
 ## Noviembre de 2026 {#nov-2026}
 
