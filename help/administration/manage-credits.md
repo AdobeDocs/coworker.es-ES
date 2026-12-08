@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1321'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,58 @@ Los límites están desactivados de forma predeterminada. Hasta que establezca u
 1. Abra el menú de perfil y seleccione **[!UICONTROL Configuración de administración]**.
 1. Select **[!UICONTROL Créditos]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   La página **[!UICONTROL Créditos]** se abre con dos fichas: **[!UICONTROL Información general]** y **[!UICONTROL Uso del crédito]**.
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Ver uso de crédito {#view-credit-usage}
 
 Utilice la vista de uso para monitorizar el consumo de su organización y de cada usuario. Los datos de uso se actualizan en un plazo de cuatro horas, por lo que es posible que la actividad reciente aún no aparezca.
 
-1. Abra la administración de crédito. Para obtener instrucciones, consulte [Abrir administración de crédito](#open-credit-management).
-1. Revise el resumen de la organización, que muestra:
+1. [Abrir administración de crédito](#open-credit-management).
 
-   * **[!UICONTROL Con licencia]:** Los créditos incluidos en su contrato.
-   * **[!UICONTROL Consumido]:** El Compañero de trabajo acredita que su organización ha utilizado.
-   * **[!UICONTROL Disponible]:** Los créditos que quedan (con licencia menos consumidos).
-   * **[!UICONTROL Uso %]:** Porcentaje de créditos con licencia que ha utilizado.
-   * **Período contractual:** Las fechas de inicio y finalización del contrato.
+   ![Página de créditos que muestra el uso del contrato, el uso para el período seleccionado y los gráficos de uso.](./assets/credits-overview.png)
+
+1. Select usa la ficha **[!UICONTROL Información general]**.
+1. Select especificó un tipo de punto en el primer menú desplegable, por ejemplo, **[!UICONTROL Mes]**.
+1. Select un punto mediante las flechas o el segundo menú desplegable.
+
+   Todas las fechas están en UTC. La página muestra la fecha en la que se ejecutan los datos.
+
+1. Revise **[!UICONTROL Uso del contrato]**, que muestra su uso durante todo el período contractual.
+
+   * Una barra de progreso muestra los créditos utilizados del total de créditos del contrato, por ejemplo, 3.297 de los 40.000 créditos utilizados (8%) y los créditos restantes.
+   * Un indicador de estado muestra si se encuentra dentro de su límite, por ejemplo, **[!UICONTROL Dentro del límite]**.
+   * La fuente de datos (**[!UICONTROL Uso de la licencia]**) y la fecha y hora de la última actualización aparecen debajo de la barra de progreso.
+
+1. Revise las tarjetas de resumen del periodo seleccionado.
+
+   * **[!UICONTROL Créditos del contrato]** muestra los créditos incluidos en el contrato, con las fechas de inicio y finalización del período del contrato.
+   * **[!UICONTROL Utilizado]** muestra los créditos utilizados en el período seleccionado, con una comparación con el período anterior.
+   * **[!UICONTROL Restantes]** muestra los créditos que permanecen en su contrato, con el uso promedio diario para el período seleccionado.
 
    Los créditos consumidos se restablecen en el aniversario de la fecha de inicio de la licencia. Los créditos no utilizados no se transfieren.
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. Revise los gráficos de uso.
 
-1. Revisar el uso del crédito con el tiempo. Cambie entre las vistas mensual y acumulativa y elija un periodo de 3, 6 o 12 meses o un intervalo personalizado. La vista acumulada muestra una línea de créditos con licencia, para que pueda ver si está en el camino correcto para su contrato.
+   * **[!UICONTROL Uso acumulado]** muestra el total acumulado de créditos usados en el período seleccionado.
+   * **[!UICONTROL Uso diario]** muestra los créditos usados cada día en el período seleccionado. Una línea discontinua muestra el promedio diario.
+   * **[!UICONTROL Totales mensuales]** muestra los créditos usados en cada mes del período contractual. Select tiene un mes para verlo. El primer mes solo puede cubrir una parte del mes si el periodo contractual comienza en parte a lo largo del mismo.
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Revise la tabla de usuarios para ver cuántos créditos ha utilizado cada usuario este mes, su límite y el porcentaje de su límite utilizado. Puede buscar, ordenar y filtrar la tabla y exportarla como archivo CSV. La tabla muestra cuándo se actualizaron los datos por última vez.
+1. Select usa la ficha **[!UICONTROL Uso del crédito]**.
+1. Revise la tabla de usuarios.
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   La tabla muestra cuántos créditos ha utilizado cada usuario este mes, su límite y el porcentaje de su límite utilizado. Puede buscar, ordenar y filtrar la tabla y exportarla como archivo CSV. La tabla muestra cuándo se actualizaron los datos por última vez.
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+Para ir a la configuración del límite, selecciona **[!UICONTROL Administrar límites]** en la ficha **[!UICONTROL Información general]**.
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -107,8 +129,12 @@ Establece un límite de crédito mensual para controlar cuántos créditos puede
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Uno o más usuarios de Select. Si su organización tiene muchos usuarios, utilice la búsqueda o filtros para encontrarlos.
-1. Select **[!UICONTROL Establecer límite]** y, a continuación, elija una de las siguientes opciones:
+1. Uno o más usuarios de Select.
+
+   Si su organización tiene muchos usuarios, utilice la búsqueda o filtros para encontrarlos.
+
+1. Select **[!UICONTROL Establecer límite]**.
+1. Elija una de las siguientes opciones.
 
    * **[!UICONTROL Límite sugerido]:** El compañero calcula un límite mensual para cada usuario. Para obtener más información, vea [Cómo se calcula el límite sugerido](#suggested-limit).
    * **[!UICONTROL Límite personalizado]:** Escriba el número de créditos que los usuarios seleccionados pueden gastar cada mes. Por ejemplo, escriba 100 para limitar los 50 usuarios seleccionados a 100 créditos al mes cada uno. Introduzca 0 para permitir que un usuario abra Coworker, pero bloquee el envío de peticiones de datos.
@@ -119,7 +145,7 @@ Establece un límite de crédito mensual para controlar cuántos créditos puede
 1. Revise el resumen de su selección.
 1. Seleccione **[!UICONTROL Aplicar]**.
 
-   La lista de usuarios muestra el límite mensual de cada usuario seleccionado. Los nuevos usuarios obtienen el límite predeterminado desde su primer uso, si establece uno.
+   La lista de usuarios ahora muestra el límite mensual de cada usuario seleccionado. Los nuevos usuarios obtienen el límite predeterminado desde su primer uso, si establece uno.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
