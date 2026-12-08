@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -73,7 +73,7 @@ Utilice la vista de uso para monitorizar el consumo de su organización y de cad
 
    ![Página de créditos que muestra el uso del contrato, el uso para el período seleccionado y los gráficos de uso.](./assets/credits-overview.png)
 
-1. Select usa la ficha **[!UICONTROL Información general]**.
+1. Haga clic en **[!UICONTROL Información general]**.
 1. Select especificó un tipo de punto en el primer menú desplegable, por ejemplo, **[!UICONTROL Mes]**.
 1. Select un punto mediante las flechas o el segundo menú desplegable.
 
@@ -101,12 +101,20 @@ Utilice la vista de uso para monitorizar el consumo de su organización y de cad
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Select usa la ficha **[!UICONTROL Uso del crédito]**.
+1. Haga clic en **[!UICONTROL Uso del crédito]**.
 1. Revise la tabla de usuarios.
 
-   La tabla muestra cuántos créditos ha utilizado cada usuario este mes, su límite y el porcentaje de su límite utilizado. Puede buscar, ordenar y filtrar la tabla y exportarla como archivo CSV. La tabla muestra cuándo se actualizaron los datos por última vez.
+   La página muestra la fecha en la que se restablece el uso, así como la fecha y la hora en la que se actualizaron los límites por última vez. La tabla tiene las columnas siguientes.
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL Usuario]** muestra el nombre y la dirección de correo electrónico de cada usuario. Haga clic en el encabezado de la columna para ordenar la tabla.
+   * **[!UICONTROL Créditos de este mes]** muestra los créditos que el usuario ha usado este mes.
+   * **[!UICONTROL Límite mensual]** muestra el límite del usuario o **[!UICONTROL Sin límite]** si el usuario está exento.
+   * **[!UICONTROL % del límite]** muestra el porcentaje del límite que el usuario ha utilizado, con una barra de progreso.
+   * **[!UICONTROL Estado]** muestra si el usuario está **[!UICONTROL Activo]**, **[!UICONTROL Inactivo]** o si ha alcanzado el límite (**[!UICONTROL Límite alcanzado]**).
+
+   Un contador encima de la tabla muestra cuántos usuarios aparecen en la lista, por ejemplo, 50 de 126. Para encontrar un usuario, escribe un nombre o una dirección de correo electrónico en **[!UICONTROL Buscar]**.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ Para ir a la configuración del límite, selecciona **[!UICONTROL Administrar l�
 
 ## Establecer límites de crédito mensuales {#set-credit-limits}
 
-Establece un límite de crédito mensual para controlar cuántos créditos puede gastar cada usuario. Puede establecer límites para un usuario, una selección de usuarios o todos los enumerados. Los límites se restablecen al principio de cada mes natural (UTC), independientemente del periodo contractual.
+Establece un límite de crédito mensual para controlar cuántos créditos puede gastar cada usuario. Puede establecer límites para un usuario, una selección de usuarios o todos los usuarios. Los límites se restablecen al principio de cada mes natural (UTC), independientemente del periodo contractual. La pestaña **[!UICONTROL Uso del crédito]** muestra la fecha del siguiente restablecimiento.
 
-1. Abra la administración de crédito. Para obtener instrucciones, consulte [Abrir administración de crédito](#open-credit-management).
-1. Abra la lista de usuarios.
+1. [Abrir administración de crédito](#open-credit-management).
+1. Haga clic en **[!UICONTROL Uso del crédito]**.
 
-   La lista incluye usuarios y cuentas técnicas (de servicio) que tienen acceso a Coworker. Los usuarios que están bloqueados de Coworker no son elegibles y no reciben créditos.
+   ![Pestaña Uso de crédito que muestra la tabla de usuarios con sus límites mensuales y el botón Establecer límite para todos los usuarios.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   La tabla enumera los usuarios y las cuentas técnicas (de servicio) que tienen acceso a Coworker. Los usuarios que están bloqueados de Coworker no son elegibles y no reciben créditos.
 
-1. Uno o más usuarios de Select.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   Si su organización tiene muchos usuarios, utilice la búsqueda o filtros para encontrarlos.
+1. Select pide a los usuarios que establezcan un límite para.
 
-1. Select **[!UICONTROL Establecer límite]**.
+   * Para seleccionar un usuario, haga clic en el icono de edición en la fila correspondiente al usuario.
+   * Para seleccionar varios usuarios, seleccione la casilla que hay junto a cada uno y haga clic en **[!UICONTROL Establecer límite]**. Para buscar usuarios, escribe un nombre o una dirección de correo electrónico en **[!UICONTROL Buscar]**.
+   * Para seleccionar todos los usuarios, haga clic en **[!UICONTROL Establecer límite para todos los usuarios]**.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. Elija una de las siguientes opciones.
 
    * **[!UICONTROL Límite sugerido]:** El compañero calcula un límite mensual para cada usuario. Para obtener más información, vea [Cómo se calcula el límite sugerido](#suggested-limit).
