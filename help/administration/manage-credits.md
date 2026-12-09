@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ Los límites están desactivados de forma predeterminada. Hasta que establezca u
 ## Abrir administración de crédito {#open-credit-management}
 
 1. Abra la experiencia Colaborador. Para obtener instrucciones, consulta [Iniciar sesión en Compañero](/help/chat/ui-guide.md#sign-in).
-1. Abra el menú de perfil y seleccione **[!UICONTROL Configuración de administración]**.
-1. Select **[!UICONTROL Créditos]**.
+1. Abra el menú del perfil y haga clic en **[!UICONTROL Configuración de administración]**.
+1. Haga clic en **[!UICONTROL Créditos]**.
 
    La página **[!UICONTROL Créditos]** se abre con dos fichas: **[!UICONTROL Información general]** y **[!UICONTROL Uso del crédito]**.
 
@@ -118,7 +118,7 @@ Utilice la vista de uso para monitorizar el consumo de su organización y de cad
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-Para ir a la configuración del límite, selecciona **[!UICONTROL Administrar límites]** en la ficha **[!UICONTROL Información general]**.
+Para ir a la configuración del límite, haz clic en **[!UICONTROL Administrar límites]** en la ficha **[!UICONTROL Información general]**.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Establece un límite de crédito mensual para controlar cuántos créditos puede
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Revise el resumen de su selección.
-1. Seleccione **[!UICONTROL Aplicar]**.
+1. Haga clic en **[!UICONTROL Aplicar]**.
 
    La lista de usuarios ahora muestra el límite mensual de cada usuario seleccionado. Los nuevos usuarios obtienen el límite predeterminado desde su primer uso, si establece uno.
 
