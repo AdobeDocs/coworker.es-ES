@@ -4,14 +4,40 @@ title: Notas de la versión de CX Enterprise Coworker para equipos
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
+source-git-commit: fa8baee2d0623a6370072b2c5a319dba21037832
 workflow-type: tm+mt
-source-wordcount: '6232'
+source-wordcount: '6429'
 ht-degree: 0%
 ---
 # Notas de la versión de Adobe CX Enterprise Coworker para equipos {#release-notes}
 
 Las versiones de Coworker para equipos funcionan con un modelo de entrega continua que permite un enfoque más escalable y gradual de la implementación de funcionalidades.
+
+## Diciembre de 2026 {#dec-2026}
+
+**Fecha de la versión: 4 de diciembre de 2026**
+
+* Consulte estados de subdominios más claros e instrucciones para completar la configuración.
+* Revise los registros DNS y agregue remitentes de subdominios comprobados.
+* Ordene las tablas de subdominios y remitentes por sus encabezados de columna.
+* Los límites de subdominios y las configuraciones duplicadas explican los problemas en su idioma.
+* Cambie el tamaño de las columnas de administración de prueba para leer etiquetas y fechas más largas.
+* Las etiquetas de edición y administración de correo electrónico utilizan mayúsculas y minúsculas más coherentes.
+* Envíe instrucciones personalizadas de correo electrónico directamente con la tecla Intro.
+* Las sugerencias de correo electrónico permanecen a su alcance cuando se cambia el tamaño de los paneles de edición.
+* Las secciones de correo electrónico siguen desplazándose suavemente durante los movimientos de arrastre lentos.
+* Las opciones de respuesta seleccionadas tienen descripciones más claras y fáciles de leer.
+* El progreso y los anuncios de incorporación siguen el idioma seleccionado.
+* Los estilos adicionales de escritura de marca muestran etiquetas en su idioma.
+* Los campos de logotipo requeridos explican la información que falta en su idioma.
+* La validación del correo electrónico de supresión sigue el idioma de aplicación seleccionado.
+* El foco del teclado vuelve después de agregar el primer contacto suprimido.
+* Los encabezados de plantilla italianos utilizan la redacción corregida para los creadores.
+* La sustitución de logotipos preserva las directrices de uso para la futura generación de contenido.
+* Los errores de sustitución de logotipos explican el problema al conservar las ediciones.
+* Los sitios web de marcas inaccesibles muestran directrices útiles para intentarlo de nuevo.
+* Los errores de guardado de aptitudes permanecen visibles sin perder el borrador.
+* Enviar archivos adjuntos en el chat sin agregar un mensaje.
 
 ## Noviembre de 2026 {#nov-2026}
 
