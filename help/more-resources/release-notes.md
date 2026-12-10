@@ -4,14 +4,16 @@ description: Obtenga información sobre las versiones y actualizaciones de funci
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
+source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '223'
 ht-degree: 8%
 ---
 # Notas de la versión {#release-notes}
 
 Obtenga información sobre las nuevas funciones y actualizaciones de Adobe CX Enterprise Coworker. Revise cada versión por fecha.
+
+**Relacionado:** [[!UICONTROL Colaborador para equipos] Notas de la versión](../coworker-for-teams/release-notes.md).
 
 ## 10 de diciembre de 2026 {#december-10-2026}
 
@@ -28,10 +30,6 @@ Utilice a sus colaboradores en el idioma admitido y traduzca el contenido a sus 
 | Función | Descripción |
 | --- | --- |
 | Preparación global | Utilice una experiencia de producto localizada, converse con Coworker Chat en los idiomas compatibles y traduzca texto y texto enriquecido. Los idiomas de interfaz y conversación incluyen inglés, español, francés, alemán, italiano, portugués brasileño, chino simplificado, chino tradicional, japonés y coreano. La habilidad de localización de contenido admite 21 idiomas, enumerados en [idiomas de traducción admitidos](/help/global-readiness.md#supported-translation-languages). El compañero comprueba los pares de traducción admitidos antes de traducir. Para obtener información de acceso, revisa [disponibilidad de idioma](/help/global-readiness.md#language-availability). Más información sobre [preparación global](/help/global-readiness.md). |
-
-## Notas de la versión de Coworker para equipos {#coworker-release-notes}
-
-* Consulte [[!UICONTROL Colaborador para equipos] notas de la versión](../coworker-for-teams/release-notes.md) para ver mejoras y correcciones de características. Las versiones se entregan continuamente.
 
 ## Notas de la versión central de CX Enterprise {#cx-enterprise-release-notes}
 
