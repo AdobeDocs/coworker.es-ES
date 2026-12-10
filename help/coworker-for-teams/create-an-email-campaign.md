@@ -4,9 +4,9 @@ title: Creación de una campaña de correo electrónico
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
 workflow-type: tm+mt
-source-wordcount: '933'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Creación de una campaña de correo electrónico {#create-an-email-campaign}
@@ -110,13 +110,44 @@ Existen dos formas de actualizar el contenido.
   * &quot;Acorta la copia del cuerpo&quot;.
   * &quot;Haga que call to action sea más fuerte&quot;.
 
-También puede utilizar los botones de IA para refinar el Asunto o el Preencabezado.
+Haga clic en **Configuración del remitente** para usar los botones de inteligencia artificial aplicada y ayudar a restringir el asunto o el encabezado previo del correo electrónico.
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Pulse la tecla escape siempre que esté en un cuadro de diálogo o en el editor de Coworker de Campaign (campañas, recorrido, etc.) para salir rápidamente.
+>Presione la tecla escape siempre que esté en un cuadro de diálogo o editor de equipos de Coworker (campañas, recorrido, etc.) para salir rápidamente.
+
+### Acciones en el editor
+
+**Vista de escritorio y móvil**
+
+Select utiliza el icono del dispositivo móvil o de escritorio para ver el rendimiento del correo electrónico en cada formato y realizar los cambios necesarios.
+
+**Historial de versiones**
+
+Haga clic en el icono Historial de versiones para revisar todas las versiones anteriores del correo electrónico y, si lo desea, volver a una.
+
+**Generar imágenes y texto**
+
+Select una imagen o un cuerpo de texto y haga clic en el icono AI para generar o regenerar el contenido.
+
+Imágenes: escriba un mensaje para que se cree o edite una imagen.
+
+Texto: permite acortar o alargar el texto, actualizar su tono o reescribirlo por completo. También puede introducir instrucciones personalizadas.
+
+**Editar imágenes en Adobe Express**
+
+Utilice Adobe Express para editar las imágenes en Colaborador para equipos. Puede usarlo con o sin una licencia.
+
+Usuarios con una licencia: tiene acceso completo al editor web de Adobe Express, lo que le permite ajustar la configuración de los recursos, generar contenido con Firefly, agregar texto y aplicar personalizaciones adicionales. Para obtener información detallada, consulte [Documentación de Adobe Express](https://helpx.adobe.com/express/web.html).
+
+Usuarios sin licencia: puede utilizar cualquiera de las siguientes herramientas:
+
+* Redimensionar imagen
+* Quitar fondo
+* Recortar imagen
+* Convertir a JPEG o PNG
 
 ## Paso 5: Enviar un correo electrónico de prueba
 
@@ -161,3 +192,7 @@ Asegúrese de que el archivo CSV no contenga caracteres ocultos &quot;enriquecid
 **¿Cómo comparto un borrador de campaña con un compañero de equipo para que lo revise?**
 
 No hay ningún botón &quot;Compartir&quot; en este momento. Sin embargo, puede descargar el contenido como HTML o exportarlo como un documento de PDF o Word.
+
+**¿Adobe conserva las credenciales en las imágenes?**
+
+Sí, la exportación o descarga conserva sus credenciales de contenido, y cualquier aterrizaje de correo electrónico en la bandeja de entrada del usuario final (ya sea enviando un correo electrónico de prueba o iniciando una campaña) conserva las credenciales de contenido. [Más información](/help/coworker-for-teams/c2pa-metadata.md)
