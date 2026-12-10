@@ -33,7 +33,7 @@ Utilice a sus colaboradores en el idioma admitido y traduzca el contenido a sus 
 
 Para una cobertura adicional de la versión, elija las notas que coincidan con la experiencia que utiliza.
 
-* [Notas de la versión de CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): mejoras y correcciones de características para Coworker Chat, enumeradas en las Notas de la versión de Experience Platform.
+* [Notas de la versión de CX Enterprise Coworker](https://experienceleague.adobe.com/es/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): mejoras y correcciones de características para Coworker Chat, enumeradas en las Notas de la versión de Experience Platform.
 * [[!UICONTROL Colaborador para equipos] notas de la versión](../coworker-for-teams/release-notes.md): Mejoras de características y correcciones para Colaborador para equipos. Las versiones se entregan continuamente.
 
 ## Notas de la versión central de CX Enterprise {#cx-enterprise-release-notes}
