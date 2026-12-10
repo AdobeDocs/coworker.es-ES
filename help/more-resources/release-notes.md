@@ -4,14 +4,22 @@ description: Obtenga información sobre las versiones y actualizaciones de funci
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # Notas de la versión {#release-notes}
 
 Obtenga información sobre las nuevas funciones y actualizaciones de Adobe CX Enterprise Coworker. Revise cada versión por fecha.
+
+## 10 de diciembre de 2026 {#december-10-2026}
+
+Administre los créditos de Coworker y controle el uso en toda su organización.
+
+| Función | Descripción |
+| --- | --- |
+| Administrar créditos | Los administradores pueden ver los créditos contratados, disponibles y consumidos, monitorizar el uso para la organización y los usuarios individuales, y establecer límites de crédito mensuales. Más información sobre [administrar créditos](/help/administration/manage-credits.md). |
 
 ## 7 de diciembre de 2026 {#december-7-2026}
 
