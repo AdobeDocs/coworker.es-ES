@@ -140,7 +140,7 @@ Texto: permite acortar o alargar el texto, actualizar su tono o reescribirlo por
 
 Utilice Adobe Express para editar las imágenes en Colaborador para equipos. Puede usarlo con o sin una licencia.
 
-Usuarios con una licencia: tiene acceso completo al editor web de Adobe Express, lo que le permite ajustar la configuración de los recursos, generar contenido con Firefly, agregar texto y aplicar personalizaciones adicionales. Para obtener información detallada, consulte [Documentación de Adobe Express](https://helpx.adobe.com/express/web.html).
+Usuarios con una licencia: tiene acceso completo al editor web de Adobe Express, lo que le permite ajustar la configuración de los recursos, generar contenido con Firefly, agregar texto y aplicar personalizaciones adicionales. Para obtener información detallada, consulte [Documentación de Adobe Express](https://helpx.adobe.com/es/express/web.html).
 
 Usuarios sin licencia: puede utilizar cualquiera de las siguientes herramientas:
 
