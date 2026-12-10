@@ -4,10 +4,10 @@ description: Obtenga información sobre las versiones y actualizaciones de funci
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
 workflow-type: tm+mt
-source-wordcount: '281'
-ht-degree: 7%
+source-wordcount: '237'
+ht-degree: 8%
 ---
 # Notas de la versión {#release-notes}
 
@@ -29,12 +29,9 @@ Utilice a sus colaboradores en el idioma admitido y traduzca el contenido a sus 
 | --- | --- |
 | Preparación global | Utilice una experiencia de producto localizada, converse con Coworker Chat en los idiomas compatibles y traduzca texto y texto enriquecido. Los idiomas de interfaz y conversación incluyen inglés, español, francés, alemán, italiano, portugués brasileño, chino simplificado, chino tradicional, japonés y coreano. La habilidad de localización de contenido admite 21 idiomas, enumerados en [idiomas de traducción admitidos](/help/global-readiness.md#supported-translation-languages). El compañero comprueba los pares de traducción admitidos antes de traducir. Para obtener información de acceso, revisa [disponibilidad de idioma](/help/global-readiness.md#language-availability). Más información sobre [preparación global](/help/global-readiness.md). |
 
-## Notas de la versión de Coworker {#coworker-release-notes}
+## Notas de la versión de Coworker para equipos {#coworker-release-notes}
 
-Para una cobertura adicional de la versión, elija las notas que coincidan con la experiencia que utiliza.
-
-* [Notas de la versión de CX Enterprise Coworker](https://experienceleague.adobe.com/es/docs/experience-platform/release-notes/latest#cx-enterprise-coworker): mejoras y correcciones de características para Coworker Chat, enumeradas en las Notas de la versión de Experience Platform.
-* [[!UICONTROL Colaborador para equipos] notas de la versión](../coworker-for-teams/release-notes.md): Mejoras de características y correcciones para Colaborador para equipos. Las versiones se entregan continuamente.
+* Consulte [[!UICONTROL Colaborador para equipos] notas de la versión](../coworker-for-teams/release-notes.md) para ver mejoras y correcciones de características. Las versiones se entregan continuamente.
 
 ## Notas de la versión central de CX Enterprise {#cx-enterprise-release-notes}
 
