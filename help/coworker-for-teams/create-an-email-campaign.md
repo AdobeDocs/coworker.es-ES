@@ -150,7 +150,7 @@ Utilice Adobe Express para editar las imágenes en Colaborador para equipos. Pue
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**Usuarios con una licencia**: Tiene acceso completo al editor web de Adobe Express, lo que le permite ajustar la configuración de los recursos, generar contenido con Firefly, agregar texto y aplicar personalizaciones adicionales. Para obtener información detallada, consulte [Documentación de Adobe Express](https://helpx.adobe.com/express/web.html).
+**Usuarios con una licencia**: Tiene acceso completo al editor web de Adobe Express, lo que le permite ajustar la configuración de los recursos, generar contenido con Firefly, agregar texto y aplicar personalizaciones adicionales. Para obtener información detallada, consulte [Documentación de Adobe Express](https://helpx.adobe.com/es/express/web.html).
 
 **Usuarios sin licencia**: puede usar cualquiera de las siguientes herramientas:
 
