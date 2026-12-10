@@ -4,9 +4,9 @@ description: Consulte los artículos y vídeos nuevos y actualizados en la docum
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # Actualizaciones de la documentación {#documentation-updates}
@@ -18,6 +18,7 @@ Utilice esta página para buscar contenido nuevo y actualizado de forma sustanci
 **10 de diciembre de 2026**
 
 * Nuevo: [Administrar créditos en Compañero de trabajo](../administration/manage-credits.md). Los administradores pueden ver el uso del crédito por parte de la organización y los usuarios, establecer límites de crédito mensuales y comprender las alertas y la aplicación cuando se alcanzan los límites.
+* Actualizado: [Flujos de trabajo de chat de compañeros](../chat/use-cases/workflows.md). La sección Campañas orquestadas de Journey Optimizer, ahora denominadas campañas de Journey Optimizer, también enumera la aptitud de Administración de campañas para crear y administrar campañas activadas por la acción y la API.
 
 **8 de diciembre de 2026**
 
