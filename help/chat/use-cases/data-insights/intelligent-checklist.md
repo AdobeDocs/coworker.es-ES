@@ -1,9 +1,29 @@
 ---
 title: Generación de una lista de comprobación de implementación en proyectos de compañeros
 description: Descubra cómo Proyectos de compañeros genera una lista de comprobación de implementación previamente rellenada a partir de su plan de guías de implementación, con pasos que puede asignar y rastrear.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Utilice esta lista de comprobación para:
 
 * Introduzca puertas de aprobación para los pasos que necesiten desactivación antes de que su equipo avance.
 
+## Planificar una implementación de Customer Journey Analytics: plan paso a paso
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Antes de empezar
 
@@ -59,9 +82,9 @@ Antes de utilizar esta función, tenga en cuenta lo siguiente:
 
 1. Inicie sesión en Coworker.
 
-1. Seleccione [!UICONTROL **Proyectos**] en el carril de navegación.
+1. [!UICONTROL **Proyectos**] de Select en el carril de navegación.
 
-1. Seleccione [!UICONTROL **Nuevo proyecto**] y, a continuación, seleccione el manual predefinido que coincida con su plan de guía de implementación.
+1. Select [!UICONTROL **Nuevo proyecto**] y, a continuación, seleccione el manual predefinido que coincida con su plan de guía de implementación.
 
    El compañero transforma su plan en un proyecto previamente completado con los pasos ordenados para su ruta.
 
