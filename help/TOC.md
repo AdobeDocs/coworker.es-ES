@@ -6,10 +6,10 @@ description: Obtenga información sobre las herramientas de IA en CX Enterprise.
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
-ht-degree: 20%
+source-wordcount: '426'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -57,6 +57,7 @@ ht-degree: 20%
     - Incorporación de datos {#data-onboarding}
       - {hide-from-toc}[Incorporar datos con el compañero](./agents/data-onboarding-skill.md)
     - Administración de datos {#data-management}
+      - [Preparación y administración de datos con SQL](./chat/use-cases/data-management/sql-data-prep.md)
       - [Administrar la retención del lago de datos](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Públicos {#audiences}
       - [Evaluar el estado de la plataforma y crear audiencias](./chat/use-cases/audiences/create-audience-from-natural-language.md)
