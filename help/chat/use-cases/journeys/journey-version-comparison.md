@@ -7,9 +7,9 @@ doc-type: Feature Video
 duration: 243
 last-substantial-update: '2026-11-04T00:00:00.000Z'
 jira: KT-22988
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '140'
 ht-degree: 8%
 ---
 
@@ -21,6 +21,6 @@ Aprenda a utilizar Coworker para comparar versiones de un recorrido de Adobe Jou
 
 ## Consulte también
 
-- [Colaborador para recorridos: herramientas de Recorrido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-tools){target="_blank"}, para el caso de uso de comparación de versiones y los mensajes de ejemplo.
-- [Aptitudes de colaborador para Journey Optimizer](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, una descripción general de las aptitudes de colaborador en Journey Optimizer.
+- [Colaborador para recorridos: herramientas de Recorrido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-tools){target="_blank"}, para el caso de uso de comparación de versiones y los mensajes de ejemplo.
+- [Aptitudes de colaborador para Journey Optimizer](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, una descripción general de las aptitudes de colaborador en Journey Optimizer.
 - [Más flujos de trabajo de Coworker Chat](../workflows.md#journeys)

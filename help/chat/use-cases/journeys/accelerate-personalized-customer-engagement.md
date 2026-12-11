@@ -8,9 +8,9 @@ doc-type: Feature Video
 duration: 277
 last-substantial-update: 2026-11-04
 jira: KT-23065
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '224'
 ht-degree: 0%
 ---
 
@@ -22,7 +22,7 @@ Descubra cómo Adobe CX Enterprise Coworker ayuda a convertir un objetivo de mar
 
 ## Consulte también
 
-- [Compañero de trabajo para recorridos: creación de Recorrido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"}, con casos de uso clave, prácticas recomendadas de solicitud y habilidades fuera del ámbito para crear recorridos en Adobe Journey Optimizer.
-- [Compañero de trabajo para recorridos: creación de contenido de canal](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#channel-content-create){target="_blank"}, para generar contenido de mensaje específico de canal en Adobe Journey Optimizer.
-- [Aptitudes de colaborador para Journey Optimizer](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, una descripción general de las aptitudes de colaborador en Journey Optimizer.
+- [Compañero de trabajo para recorridos: creación de Recorrido](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"}, con casos de uso clave, prácticas recomendadas de solicitud y habilidades fuera del ámbito para crear recorridos en Adobe Journey Optimizer.
+- [Compañero de trabajo para recorridos: creación de contenido de canal](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/coworker/journeys-coworker-skills#channel-content-create){target="_blank"}, para generar contenido de mensaje específico de canal en Adobe Journey Optimizer.
+- [Aptitudes de colaborador para Journey Optimizer](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, una descripción general de las aptitudes de colaborador en Journey Optimizer.
 - [Más flujos de trabajo de Coworker Chat](../workflows.md#journeys)

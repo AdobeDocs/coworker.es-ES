@@ -4,24 +4,15 @@ description: Obtenga información acerca de Adobe CX Enterprise Coworker para pl
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
+source-git-commit: 30c33aa813480695bb70644348526027fa2ec185
 workflow-type: tm+mt
-source-wordcount: '2212'
+source-wordcount: '2157'
 ht-degree: 1%
 ---
 
 # Adobe CX Enterprise Coworker para plataformas de IA
 
 Utilice Adobe CX Enterprise Coworker para plataformas de IA para obtener perspectivas de marketing en las herramientas de IA que ya utiliza. Haga preguntas en lenguaje natural sin cambiar de herramienta. Busque el producto que aparece como Adobe CX Enterprise Coworker en cada plataforma.
-
->[!IMPORTANT]
->
->La Beta de MCP [!DNL Real-Time CDP] finaliza el 31 de enero de 2027. Después de esta fecha, ya no podrá conectar clientes MCP al servidor de Beta.
->
->Para continuar trabajando con [!DNL Real-Time CDP], use [!DNL Adobe CX Enterprise Coworker for AI Platforms].
->Revise los [requisitos previos](#prerequisites) y las [instrucciones de configuración](#set-up-coworker) para [!DNL Claude], [!DNL ChatGPT] o [!DNL Microsoft Copilot].
->
->Este aviso se aplica solamente a [!DNL Real-Time CDP] MCP Beta, no a [!DNL Adobe CX Enterprise Coworker].
 
 Encuentre las plataformas disponibles y sus instrucciones de configuración en [Configurar compañero](#set-up-coworker).
 
