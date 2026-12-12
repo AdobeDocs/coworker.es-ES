@@ -4,9 +4,9 @@ title: Flujos de trabajo de chat
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 6%
 ---
 # Flujos de trabajo de Coworker Chat {#use-cases}
@@ -131,6 +131,7 @@ El chat de compañeros de trabajo le permite consultar, analizar y actuar en los
 | Flujo de trabajo | Descripción | Habilidades | Aplicación | Indicadores de ejemplo |
 | --- | --- | --- | --- | --- |
 | [Crear audiencias a partir de idioma natural](audiences/create-audience-from-natural-language.md) | Orqueste la creación de audiencias paso a paso con la aprobación del usuario en cada fase. Esto incluye audiencias B2C y B2B. | `audience-creation-flow` | Real-Time CDP | &quot;Crear una audiencia de usuarios que compraron en los últimos 30 días&quot; <br> &quot;Crear un segmento para miembros de fidelidad de alto valor en California&quot; |
+| Creación de una audiencia con SQL (disponibilidad limitada) | Defina la pertenencia a audiencias mediante SQL en los conjuntos de datos del lago de datos, calcule el tamaño de la audiencia, cree audiencias con la aprobación del usuario y programe actualizaciones recurrentes de la pertenencia | <!-- TODO: Confirm skill name --> | Adobe Experience Platform, Real-Time CDP | &quot;Crear una audiencia de clientes cuyo valor de pedido promedio esté en el 10 % superior de su región&quot; <br> &quot;Crear una audiencia de clientes que compraron en los últimos 90 días pero no en los últimos 30 días&quot; <br> &quot;Actualizar esta audiencia todos los lunes&quot; |
 | Generar definiciones de PQL | Montar definiciones de audiencia de propiedades XDM, eventos de comportamiento o audiencias existentes; admitir ventanas de tiempo y agregación | `segment-definition-assembly` | Real-Time CDP | &quot;Crear un PQL para usuarios que vieron más de 3 productos pero no compraron&quot; <br> &quot;Agregar un período de tiempo de 7 días a mi condición de evento&quot; |
 | Buscar y buscar audiencias | Buscar audiencias por ID, nombre y búsqueda semántica; detectar duplicados y analizar superposición; buscar audiencias en función de la definición del segmento | `audience-search` | Real-Time CDP | &quot;Buscar todas las audiencias de fidelidad&quot; <br> &quot;¿Hay un duplicado de mi audiencia de &#39;Compradores de vacaciones&#39;?&quot; |
 | Calcular tamaño de audiencia | Calcular el alcance del perfil para una expresión de PQL mediante la API de previsualización de Adobe Experience Platform con sondeo | `audience-size-estimate` | Real-Time CDP | &quot;¿Qué tamaño tiene esta audiencia?&quot; <br> &quot;Alcance estimado de esta expresión PQL&quot; |
@@ -367,6 +368,7 @@ Use el chat de compañeros para examinar, analizar y planificar experimentos, y 
 | --- | --- | --- | --- | --- |
 | [Busque datos que merecen ser optimizados o limpiados](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Obtenga una idea de si los datos de los eventos de experiencia se pueden optimizar mostrando los conjuntos de datos más grandes, menos utilizados u olvidados como candidatos para la limpieza o una política de retención del lago de datos | `List datasets` | Adobe Experience Platform | &quot;Siento que mis datos se pueden optimizar&quot; <br> &quot;Ayúdenme a comprender el valor de mis datos&quot; <br> &quot;Optimizar los datos de mi zona protegida&quot; <br> &quot;Limpiar los conjuntos de datos de mi zona protegida&quot; |
 | [Investigar el uso y administrar la retención de un conjunto de datos](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Una vez que haya encontrado un conjunto de datos que vale la pena examinar más de cerca, descubra cómo se utiliza de forma activa, modele el impacto de una posible política de retención de lago de datos y establezca, cambie o elimine esa política cuando esté listo, con su revisión y aprobación antes de que cambie algo | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;¿De qué forma se utiliza mi conjunto de datos de eventos web?&quot; <br> &quot;¿Cuál sería el impacto si configuro un periodo de retención de 60 días en este conjunto de datos?&quot; |
+| [Preparar y administrar datos con SQL](./data-management/sql-data-prep.md) | Genere SQL a partir del lenguaje natural, previsualice los resultados de las consultas, optimice las consultas existentes, diagnostique y corrija los errores de SQL y programe consultas recurrentes con alertas | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;Escribir una consulta SQL para resumir la participación del cliente por tipo de evento&quot; <br> &quot;Optimizar esta consulta sin cambiar sus resultados&quot; <br> &quot;Diagnosticar y corregir este error de SQL&quot; <br> &quot;Programar esta consulta para que se ejecute a diario y avisarme si falla&quot; |
 
 ## Herramientas de zona protegida
 
