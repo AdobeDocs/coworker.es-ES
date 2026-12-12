@@ -64,7 +64,7 @@ Utilice esta aptitud para:
 
 ## Planifique, implemente y valide una implementación de medios de streaming
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510446/?captions=spa&learn=on&enablevpops)
 
 ## Antes de empezar
 
