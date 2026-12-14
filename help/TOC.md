@@ -6,10 +6,10 @@ description: Obtenga información sobre las herramientas de IA en CX Enterprise.
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
+source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 19%
+source-wordcount: '428'
+ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -108,7 +108,7 @@ ht-degree: 19%
     - [Administración de complementos para su organización](./customizations/plugins/manage-plugins-for-your-org.md)
   - Conectores externos {#external-connectors}
     - {hide-from-toc}[Amazon Ads](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[Genio Databricks](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[Databricks Genie One](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google Ads](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Almacenamiento en la nube de Google](./customizations/external-connectors/google-cloud-storage.md)
