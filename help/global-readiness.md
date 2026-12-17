@@ -4,10 +4,10 @@ description: Obtenga información acerca de la compatibilidad con idiomas y la p
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: ht
-source-wordcount: '1313'
-ht-degree: 100%
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
+workflow-type: tm+mt
+source-wordcount: '1325'
+ht-degree: 95%
 ---
 
 # Preparación global {#global-readiness}
@@ -71,7 +71,7 @@ Utilice la interfaz y converse con el chat de Coworker en los siguientes 10 idio
 - Japonés
 - Coreano
 
-La localización de contenido tiene la [lista de idiomas admitidos](#supported-translation-languages) por separado. Coworker comprueba los pares de traducción admitidos y las variantes de configuración regional cuando solicita una traducción.
+La localización de contenido tiene la [lista de idiomas admitidos](#supported-translation-languages) por separado. El compañero comprueba los pares de idiomas de origen y destino admitidos y las variantes de configuración regional cuando solicita una traducción.
 
 ## Comportamiento del lenguaje de conversación {#conversation-language-behavior}
 
@@ -109,7 +109,7 @@ Utilice un idioma de la lista de idiomas admitidos cuando interactúe con el cha
 
 Utilice la localización de contenido para traducir texto y texto enriquecido a uno o más idiomas preguntando en el idioma cotidiano. Sus traducciones pueden reflejar la voz, el tono y la terminología aprobada de su marca. Cada traducción incluye una puntuación de calidad para ayudarle a revisarla. Las traducciones no son definitivas hasta que las acepte.
 
-Puede solicitar varios idiomas de destino en una conversación. Coworker comprueba los pares de idiomas y pide una aclaración cuando un idioma de destino tiene distintas variantes.
+Puede solicitar varios idiomas de destino en una conversación. El compañero comprueba los pares de idioma de origen y destino y solicita una aclaración cuando un idioma de destino tiene varias variantes.
 
 ### Idiomas de traducción admitidos {#supported-translation-languages}
 
@@ -137,7 +137,7 @@ La habilidad para la localización de contenido es compatible con los 21 idiomas
 - Turco
 - Ucraniano
 
-Esta lista se aplica a la localización de contenido, no a la interfaz de producto ni a las conversaciones del chat de Coworker. Coworker comprueba si los pares de idioma solicitados son compatibles antes de traducir.
+Esta lista se aplica a la localización de contenido, no a la interfaz de producto ni a las conversaciones del chat de Coworker. El compañero comprueba si los pares de idioma de origen y destino solicitados son compatibles antes de traducir.
 
 ### Perfiles de localización {#localization-profiles}
 
@@ -205,7 +205,7 @@ Proporcione los idiomas de destino y del contenido de origen y, a continuación,
 
 1. Revise el idioma de origen y las variantes de destino y responda cualquier pregunta de aclaración.
 
-   Coworker comprueba si los pares de idiomas son compatibles antes de traducir.
+   El compañero comprueba si los pares de idioma de origen y destino son compatibles antes de traducir.
 
 1. Indique a Coworker si desea aplicar un **[!UICONTROL perfil de localización]** o traducirlo sin uno.
 
