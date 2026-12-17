@@ -4,9 +4,9 @@ title: Flujos de trabajo de chat
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
+source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
 workflow-type: tm+mt
-source-wordcount: '9619'
+source-wordcount: '9611'
 ht-degree: 6%
 ---
 # Flujos de trabajo de Coworker Chat {#use-cases}
@@ -308,8 +308,8 @@ Utilice el chat de Coworker para buscar y actualizar entregas, administrar recur
 **Información relacionada**
 
 * [Introducción a Adobe Campaign](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/get-started){target="_blank"} proporciona información general sobre Adobe Campaign v8.
-* [Trabajar con IA](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/ai-features){target="_blank"} proporciona información general sobre el compañero de trabajo y las habilidades disponibles en Adobe Campaign v8.
-* [Trabajar con IA en la web de Campaign](https://experienceleague.adobe.com/es/docs/campaign-web/v8/start/ai-features){target="_blank"} explica cómo abrir Colaborador desde la web de Campaign y enumera las preguntas sugeridas.
+* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} proporciona información general sobre Coworker y las habilidades disponibles en Adobe Campaign v8.
+* [Compañero de trabajo en Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} explica cómo abrir Compañero de trabajo desde Campaign Web y enumera las preguntas sugeridas.
 
 ## Optimización
 
