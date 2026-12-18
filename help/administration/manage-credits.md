@@ -1,7 +1,7 @@
 ---
 title: Administrar créditos en Compañero de trabajo
 description: Obtenga información sobre cómo ver el uso del crédito, establecer límites de crédito mensuales para los usuarios y comprender las alertas en Adobe CX Enterprise Coworker. Monitorice el consumo y controle el gasto para su organización.
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
 workflow-type: tm+mt
-source-wordcount: '1462'
+source-wordcount: '1436'
 ht-degree: 0%
 ---
 <!--
@@ -48,7 +48,7 @@ Los usuarios que no son administradores no ven **[!UICONTROL Configuración de a
 
 ## Cómo funciona la administración de crédito {#how-credits-work}
 
-Cada organización tiene un número total de créditos de licencia para su período contractual. El compañero utiliza los créditos a medida que la gente lo usa. Credit Management proporciona a los administradores los siguientes controles:
+Cada organización tiene un número total de créditos de licencia para su período de licencia anual. El compañero utiliza los créditos a medida que la gente lo usa. Credit Management proporciona a los administradores los siguientes controles:
 
 * **Visibilidad:** Consulte los créditos con licencia, consumidos y disponibles para su organización, el uso a lo largo del tiempo y el uso para cada usuario.
 * **Límites:** Establezca un límite de crédito mensual para cada usuario.
@@ -63,35 +63,37 @@ Los límites están desactivados de forma predeterminada. Hasta que establezca u
 1. Abra el menú del perfil y haga clic en **[!UICONTROL Configuración de administración]**.
 1. Haga clic en **[!UICONTROL Créditos]**.
 
-   La página **[!UICONTROL Créditos]** se abre con dos fichas: **[!UICONTROL Información general]** y **[!UICONTROL Uso del crédito]**.
+   La página **[!UICONTROL Créditos]** se abre con dos fichas: **[!UICONTROL Información general]** y **[!UICONTROL Asignaciones]**.
 
    <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Ver uso de crédito {#view-credit-usage}
 
-Utilice la vista de uso para monitorizar el consumo de su organización y de cada usuario. Los datos de uso se actualizan en un plazo de cuatro horas, por lo que es posible que la actividad reciente aún no aparezca.
+Utilice la vista de uso para monitorizar el consumo de su organización y de cada usuario. Los datos de uso se actualizan en un plazo de dos horas, por lo que es posible que la actividad reciente aún no aparezca.
 
 1. [Abrir administración de crédito](#open-credit-management).
 
-   ![Página de créditos que muestra el uso del contrato, el uso para el período seleccionado y los gráficos de uso.](./assets/credits-overview.png)
+   ![Página de créditos que muestra los créditos utilizados para el período seleccionado, el uso para el período seleccionado y los gráficos de uso.](./assets/credits-overview.png)
 
-1. Haga clic en **[!UICONTROL Información general]**.
+1. En la página [!UICONTROL Créditos], haga clic en **[!UICONTROL Información general]**.
 1. Select especificó un tipo de punto en el primer menú desplegable, por ejemplo, **[!UICONTROL Mes]**.
 1. Select un punto mediante las flechas o el segundo menú desplegable.
 
    Todas las fechas están en UTC. La página muestra la fecha en la que se ejecutan los datos.
 
-1. Revise **[!UICONTROL Uso del contrato]**, que muestra su uso durante todo el período contractual.
+1. Revise **[!UICONTROL Créditos utilizados]** y el intervalo de fechas que se muestra al lado o debajo, que muestra el uso durante el período seleccionado. Por ejemplo, **[!UICONTROL créditos usados del 1 de diciembre al 18 de diciembre]**.
 
-   * Una barra de progreso muestra los créditos utilizados del total de créditos del contrato, por ejemplo, 3.297 de los 40.000 créditos utilizados (8%) y los créditos restantes.
+   * Una barra de progreso muestra los créditos utilizados de sus créditos totales anuales de licencia y los créditos restantes.
    * Un indicador de estado muestra si se encuentra dentro de su límite, por ejemplo, **[!UICONTROL Dentro del límite]**.
    * La fuente de datos (**[!UICONTROL Uso de la licencia]**) y la fecha y hora de la última actualización aparecen debajo de la barra de progreso.
 
 1. Revise las tarjetas de resumen del periodo seleccionado.
 
-   * **[!UICONTROL Créditos del contrato]** muestra los créditos incluidos en el contrato, con las fechas de inicio y finalización del período del contrato.
-   * **[!UICONTROL Utilizado]** muestra los créditos utilizados en el período seleccionado, con una comparación con el período anterior.
-   * **[!UICONTROL Restantes]** muestra los créditos que permanecen en su contrato, con el uso promedio diario para el período seleccionado.
+   * En la vista **[!UICONTROL Mes]**, la segunda tarjeta es **[!UICONTROL Incluso la división mensual]**. Muestra la cantidad mensual sugerida derivada de sus créditos de licencia anuales. Esta cantidad es una sugerencia, no un límite.
+   * **[!UICONTROL Utilizado]** muestra los créditos utilizados en el período seleccionado, con una comparación con el período anterior. En la vista **[!UICONTROL Year]**, esta tarjeta también muestra el uso promedio diario.
+   * En la vista **[!UICONTROL Mes]**, **[!UICONTROL Restantes de este mes]** muestra los créditos restantes en el mes seleccionado.
+
+   Los créditos se conceden anualmente. En las vistas **[!UICONTROL Mes]** y **[!UICONTROL Trimestre]**, un banner explica que la cantidad mensual es una división par y es solo una sugerencia, no un límite. Utilice el banner para interpretar el importe restante del periodo seleccionado; no representa un límite de crédito.
 
    Los créditos consumidos se restablecen en el aniversario de la fecha de inicio de la licencia. Los créditos no utilizados no se transfieren.
 
@@ -99,11 +101,11 @@ Utilice la vista de uso para monitorizar el consumo de su organización y de cad
 
    * **[!UICONTROL Uso acumulado]** muestra el total acumulado de créditos usados en el período seleccionado.
    * **[!UICONTROL Uso diario]** muestra los créditos usados cada día en el período seleccionado. Una línea discontinua muestra el promedio diario.
-   * **[!UICONTROL Totales mensuales]** muestra los créditos usados en cada mes del período contractual. Select tiene un mes para verlo. El primer mes solo puede cubrir una parte del mes si el periodo contractual comienza en parte a lo largo del mismo.
+   * **[!UICONTROL Totales mensuales]** muestra los créditos usados en cada mes del período de licencia anual. Select tiene un mes para verlo. El primer mes solo puede cubrir una parte del mes si el período de licencia comienza en parte.
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. Haga clic en **[!UICONTROL Uso del crédito]**.
+1. Haga clic en **[!UICONTROL Asignaciones]**.
 1. Revise la tabla de usuarios.
 
    La página muestra la fecha en la que se restablece el uso, así como la fecha y la hora en la que se actualizaron los límites por última vez. La tabla tiene las columnas siguientes.
@@ -130,12 +132,12 @@ Para ir a la configuración del límite, haz clic en **[!UICONTROL Administrar l
 
 ## Establecer límites de crédito mensuales {#set-credit-limits}
 
-Establece un límite de crédito mensual para controlar cuántos créditos puede gastar cada usuario. Puede establecer límites para un usuario, una selección de usuarios o todos los usuarios. Los límites se restablecen al principio de cada mes natural (UTC), independientemente del periodo contractual. La pestaña **[!UICONTROL Uso del crédito]** muestra la fecha del siguiente restablecimiento.
+Establece un límite de crédito mensual para controlar cuántos créditos puede gastar cada usuario. Puede establecer límites para un usuario, una selección de usuarios o todos los usuarios. Los límites se restablecen al comienzo de cada mes natural (UTC), independientemente del período de licencia anual. La ficha **[!UICONTROL Asignaciones]** muestra la fecha del siguiente restablecimiento.
 
 1. [Abrir administración de crédito](#open-credit-management).
-1. Haga clic en **[!UICONTROL Uso del crédito]**.
+1. Haga clic en **[!UICONTROL Asignaciones]**.
 
-   ![Pestaña Uso de crédito que muestra la tabla de usuarios con sus límites mensuales y el botón Establecer límite para todos los usuarios.](./assets/credit-usage.png)
+   ![Pestaña Asignaciones que muestra la tabla de usuarios con sus límites mensuales y el botón Establecer límite para todos los usuarios.](./assets/credits-allocation.png)
 
    La tabla enumera los usuarios y las cuentas técnicas (de servicio) que tienen acceso a Coworker. Los usuarios que están bloqueados de Coworker no son elegibles y no reciben créditos.
 
@@ -151,7 +153,6 @@ Establece un límite de crédito mensual para controlar cuántos créditos puede
 
 1. Elija una de las siguientes opciones.
 
-   * **[!UICONTROL Límite sugerido]:** El compañero calcula un límite mensual para cada usuario. Para obtener más información, vea [Cómo se calcula el límite sugerido](#suggested-limit).
    * **[!UICONTROL Límite personalizado]:** Escriba el número de créditos que los usuarios seleccionados pueden gastar cada mes. Por ejemplo, escriba 100 para limitar los 50 usuarios seleccionados a 100 créditos al mes cada uno. Introduzca 0 para permitir que un usuario abra Coworker, pero bloquee el envío de peticiones de datos.
    * **[!UICONTROL Sin límite]:** Exime del límite a los usuarios seleccionados. Su uso sigue siendo objeto de seguimiento. Utilice esta opción para los usuarios que necesiten explorar lo que puede hacer el colaborador, como ejecutivos o administradores.
 
@@ -160,15 +161,9 @@ Establece un límite de crédito mensual para controlar cuántos créditos puede
 1. Revise el resumen de su selección.
 1. Haga clic en **[!UICONTROL Aplicar]**.
 
-   La lista de usuarios ahora muestra el límite mensual de cada usuario seleccionado. Los nuevos usuarios obtienen el límite predeterminado desde su primer uso, si establece uno.
+   La lista de usuarios ahora muestra el límite mensual de cada usuario seleccionado.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### Cálculo del límite sugerido {#suggested-limit}
-
-El límite sugerido divide los créditos que tiene disponibles cada mes por el número de usuarios elegibles y redondea el resultado a los 100 créditos más cercanos. Los créditos disponibles cada mes son los créditos restantes para el período de contrato actual divididos por los meses que quedan en el contrato. Los usuarios aptos son usuarios que tienen acceso a Compañero de trabajo y no están exentos de pago. El compañero vuelve a calcular la sugerencia cuando se renueva el contrato.
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
 
 ## Explicación de las alertas y los límites {#alerts-and-enforcement}
 
