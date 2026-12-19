@@ -308,7 +308,7 @@ Utilice el chat de Coworker para buscar y actualizar entregas, administrar recur
 **Información relacionada**
 
 * [Introducción a Adobe Campaign](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/get-started){target="_blank"} proporciona información general sobre Adobe Campaign v8.
-* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} proporciona información general sobre Coworker y las habilidades disponibles en Adobe Campaign v8.
+* [Coworker](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/coworker){target="_blank"} proporciona información general sobre Coworker y las habilidades disponibles en Adobe Campaign v8.
 * [Compañero de trabajo en Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} explica cómo abrir Compañero de trabajo desde Campaign Web y enumera las preguntas sugeridas.
 
 ## Optimización
