@@ -6,10 +6,10 @@ description: Obtenga información sobre las herramientas de IA en CX Enterprise.
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 20%
+source-wordcount: '437'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -30,6 +30,7 @@ ht-degree: 20%
     - Data Insights {#data-insights}
       - [Acerca del análisis de datos](./chat/use-cases/data-insights/analytics-overview.md)
       - [Introducción al análisis de datos](./chat/use-cases/data-insights/analytics-chat.md)
+      - [Ejecución de consultas SQL de Distiller](./chat/use-cases/data-insights/sql-execution.md)
       - Implementación y administración inteligentes {#intelligent-implementation-and-administration}
         - [Información general](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Planifique su implementación](./chat/use-cases/data-insights/implementation-guide.md)
@@ -62,6 +63,7 @@ ht-degree: 20%
     - Públicos {#audiences}
       - [Evaluar el estado de la plataforma y crear audiencias](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [De la idea a la audiencia lista para la activación](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [Creación de una audiencia con SQL](./chat/use-cases/audiences/create-audience.md)
       - [¿Por qué ha aumentado o disminuido mi audiencia?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
       - [Creación y validación de audiencias de Adobe Campaign v8](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Recorridos {#journeys}
