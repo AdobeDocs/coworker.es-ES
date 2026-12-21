@@ -32,7 +32,7 @@ Execute Distiller SQL Query acepta una sola instrucción `SELECT` o `WITH ... SE
 | Otras instrucciones que escriben o cambian datos | No |
 | Varias instrucciones en una solicitud | No |
 
-Ejecutar consulta SQL de Distiller no admite escrituras ni exportaciones grandes. Para guardar los resultados de la consulta como un conjunto de datos de Experience Platform, vea [Generar conjuntos de datos de salida a partir de los resultados de la consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Ejecutar consulta SQL de Distiller no admite escrituras ni exportaciones grandes. Para guardar los resultados de la consulta como un conjunto de datos de Experience Platform, vea [Generar conjuntos de datos de salida a partir de los resultados de la consulta](https://experienceleague.adobe.com/es/docs/experience-platform/query/ui/create-datasets).
 
 ## Límites {#limits}
 
@@ -57,7 +57,7 @@ Mientras perfecciona una consulta, la habilidad [Preparación de datos SQL](../d
 
 Si la consulta produce más filas de resultados de las que permite el límite, Coworker devuelve solo las filas que han alcanzado ese límite. Un resultado con exactamente tantas filas como el límite aún se puede completar.
 
-Si necesita el número total de registros coincidentes, pida a su compañero que ejecute una consulta `COUNT(*)` con los mismos filtros. Para ver los totales por categoría, agregue los datos con `GROUP BY`. Para inspeccionar registros individuales, limite la consulta con un filtro. Para guardar los resultados de la consulta como un conjunto de datos, vea [Generar conjuntos de datos de salida a partir de los resultados de la consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Si necesita el número total de registros coincidentes, pida a su compañero que ejecute una consulta `COUNT(*)` con los mismos filtros. Para ver los totales por categoría, agregue los datos con `GROUP BY`. Para inspeccionar registros individuales, limite la consulta con un filtro. Para guardar los resultados de la consulta como un conjunto de datos, vea [Generar conjuntos de datos de salida a partir de los resultados de la consulta](https://experienceleague.adobe.com/es/docs/experience-platform/query/ui/create-datasets).
 
 ### Concurrencia {#concurrency}
 
