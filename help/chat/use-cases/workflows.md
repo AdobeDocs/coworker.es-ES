@@ -4,9 +4,9 @@ title: Flujos de trabajo de chat
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
+source-git-commit: ddbc7bef9c57eb74ee031677ee56de685d50881c
 workflow-type: tm+mt
-source-wordcount: '9611'
+source-wordcount: '9613'
 ht-degree: 6%
 ---
 # Flujos de trabajo de Coworker Chat {#use-cases}
@@ -368,7 +368,7 @@ Use el chat de compañeros para examinar, analizar y planificar experimentos, y 
 | --- | --- | --- | --- | --- |
 | [Busque datos que merecen ser optimizados o limpiados](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Obtenga una idea de si los datos de los eventos de experiencia se pueden optimizar mostrando los conjuntos de datos más grandes, menos utilizados u olvidados como candidatos para la limpieza o una política de retención del lago de datos | `List datasets` | Adobe Experience Platform | &quot;Siento que mis datos se pueden optimizar&quot; <br> &quot;Ayúdenme a comprender el valor de mis datos&quot; <br> &quot;Optimizar los datos de mi zona protegida&quot; <br> &quot;Limpiar los conjuntos de datos de mi zona protegida&quot; |
 | [Investigar el uso y administrar la retención de un conjunto de datos](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Una vez que haya encontrado un conjunto de datos que vale la pena examinar más de cerca, descubra cómo se utiliza de forma activa, modele el impacto de una posible política de retención de lago de datos y establezca, cambie o elimine esa política cuando esté listo, con su revisión y aprobación antes de que cambie algo | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;¿De qué forma se utiliza mi conjunto de datos de eventos web?&quot; <br> &quot;¿Cuál sería el impacto si configuro un periodo de retención de 60 días en este conjunto de datos?&quot; |
-| [Preparar y administrar datos con SQL](./data-management/sql-data-prep.md) | Genere SQL a partir del lenguaje natural, previsualice los resultados de las consultas, optimice las consultas existentes, diagnostique y corrija los errores de SQL y programe consultas recurrentes con alertas | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;Escribir una consulta SQL para resumir la participación del cliente por tipo de evento&quot; <br> &quot;Optimizar esta consulta sin cambiar sus resultados&quot; <br> &quot;Diagnosticar y corregir este error de SQL&quot; <br> &quot;Programar esta consulta para que se ejecute a diario y avisarme si falla&quot; |
+| [Preparar y administrar datos con SQL](./data-management/sql-data-prep.md) | Genere SQL a partir del lenguaje natural, previsualice los resultados de las consultas, optimice las consultas existentes, diagnostique y corrija los errores de SQL y programe consultas recurrentes con alertas | `SQL Data Prep` | Adobe Experience Platform | &quot;Escribir una consulta SQL para resumir la participación del cliente por tipo de evento&quot; <br> &quot;Optimizar esta consulta sin cambiar sus resultados&quot; <br> &quot;Diagnosticar y corregir este error de SQL&quot; <br> &quot;Programar esta consulta para que se ejecute a diario y avisarme si falla&quot; |
 
 ## Herramientas de zona protegida
 
