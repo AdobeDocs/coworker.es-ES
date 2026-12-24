@@ -1,5 +1,5 @@
 ---
-title: Administrar retención de lago de datos
+title: Administre la retención del lago de datos con habilidades agénticas de administración de datos
 description: Aprenda a utilizar CX Coworker para identificar los datos de Experience Event que vale la pena optimizar, analizar el uso de los conjuntos de datos y el impacto en la retención y administrar las políticas de retención del lago de datos.
 role: Developer
 level: Beginner, Intermediate
@@ -7,20 +7,20 @@ doc-type: Feature Video
 duration: 160
 last-substantial-update: 2026-10-09
 jira: KT-22762
-source-git-commit: 0ef1f562174f53393bab97a0d0c91c666810aa20
+source-git-commit: e8dc630f0e39e274676bc3dc8340cd7c0a1b0f34
 workflow-type: tm+mt
-source-wordcount: '1316'
+source-wordcount: '1329'
 ht-degree: 1%
 ---
-# Administrar la retención del lago de datos
+# Administre la retención del lago de datos con habilidades agénticas de administración de datos {#manage-data-lake-retention}
 
-Utilice CX Coworker para comprender el valor de los datos de evento de experiencia en su zona protegida e identificar los datos que pueden beneficiarse de la optimización. Puede comenzar con una solicitud amplia, como pedir a su compañero que optimice los datos de su zona protegida o que limpie los conjuntos de datos. El colaborador utiliza el agente de administración de datos para mostrar conjuntos de datos que merecen la pena investigar, analizar cómo se utiliza un conjunto de datos, modelar el impacto de un período de retención y, cuando corresponda, ayudarle a administrar su política de retención del lago de datos.
+Utilice CX Coworker para comprender el valor de los datos de evento de experiencia en su zona protegida e identificar los datos que pueden beneficiarse de la optimización. Puede comenzar con una solicitud amplia, como pedir a su compañero que optimice los datos de su zona protegida o que limpie los conjuntos de datos. El compañero utiliza habilidades agénticas de administración de datos para mostrar conjuntos de datos que merecen la pena investigar, analizar cómo se utiliza un conjunto de datos, modelar el impacto de un período de retención y, cuando corresponda, ayudarle a administrar su política de retención del lago de datos.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504099?captions=spa&learn=on)
 
 ## Antes de empezar {#before-you-begin}
 
-Asegúrese de estar trabajando en el entorno limitado que contiene los conjuntos de datos que desea revisar. También necesita acceder al agente de gestión de datos y a los permisos de Adobe Experience Platform necesarios. Ver [Requisitos previos del agente de administración de datos](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
+Asegúrese de estar trabajando en el entorno limitado que contiene los conjuntos de datos que desea revisar. También necesita acceder a las habilidades agénticas de administración de datos y a los permisos de Adobe Experience Platform necesarios. Ver [requisitos previos de aptitudes de agente de administración de datos](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
 
 ## Optimización de datos en la zona protegida {#optimize-data-in-your-sandbox}
 
@@ -99,7 +99,7 @@ Ejemplos de peticiones de datos:
 
 ## Prácticas recomendadas {#best-practices}
 
-Tenga en cuenta las siguientes prácticas al utilizar el agente de gestión de datos:
+Tenga en cuenta las siguientes prácticas al utilizar habilidades agénticas de administración de datos:
 
 - **Empieza con una meta amplia.** Si no sabe qué conjunto de datos necesita atención, pídale a su compañero que le ayude a comprender el valor de sus datos o a optimizar los datos de su zona protegida. Utilice la aptitud Conjuntos de datos de lista para identificar conjuntos de datos con señales que sugieran un uso bajo o ningún uso reciente antes de analizar un conjunto de datos individual.
 - **Revise la vista previa de impacto antes de confirmar.** Revise lo que se conservaría y eliminaría antes de aprobar un cambio de retención.
@@ -107,4 +107,4 @@ Tenga en cuenta las siguientes prácticas al utilizar el agente de gestión de d
 
 ## Próximos pasos {#next-steps}
 
-Para obtener más información sobre las habilidades, el ámbito, el comportamiento y las limitaciones del agente de administración de datos, consulte la [descripción general del agente de administración de datos](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Para obtener más información sobre cómo funcionan las políticas de retención del lago de datos en Adobe Experience Platform, consulte la [guía de retención de conjuntos de datos de eventos de experiencia (TTL)](https://experienceleague.adobe.com/es/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
+Para obtener más información sobre el ámbito, el comportamiento y las limitaciones de las habilidades agénticas de administración de datos, consulte la [descripción general de las habilidades agénticas de administración de datos](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Para obtener más información sobre cómo funcionan las políticas de retención del lago de datos en Adobe Experience Platform, consulte la [guía de retención de conjuntos de datos de eventos de experiencia (TTL)](https://experienceleague.adobe.com/es/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
